@@ -1,0 +1,230 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-sans)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+.metric-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:1.5rem}
+.metric{background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:14px 16px}
+.metric-label{font-size:12px;color:var(--color-text-secondary);margin-bottom:6px}
+.metric-value{font-size:26px;font-weight:500;color:var(--color-text-primary);line-height:1}
+.metric-sub{font-size:11px;color:var(--color-text-tertiary);margin-top:4px}
+.section-title{font-size:13px;font-weight:500;color:var(--color-text-secondary);text-transform:uppercase;letter-spacing:.06em;margin:1.5rem 0 .75rem}
+.charts-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:1.5rem}
+.chart-card{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:16px}
+.chart-title{font-size:13px;font-weight:500;color:var(--color-text-primary);margin-bottom:12px}
+.legend{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px;font-size:11px;color:var(--color-text-secondary)}
+.legend span{display:flex;align-items:center;gap:4px}
+.legend-dot{width:9px;height:9px;border-radius:2px;flex-shrink:0}
+.sol-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-bottom:1.5rem}
+.sol-card{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:14px}
+.sol-header{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.avatar{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:500;flex-shrink:0}
+.sol-name{font-size:13px;font-weight:500;color:var(--color-text-primary)}
+.sol-setor{font-size:11px;color:var(--color-text-secondary);margin-top:2px}
+.sol-stats{display:flex;gap:12px;border-top:0.5px solid var(--color-border-tertiary);padding-top:10px}
+.sol-stat{flex:1}
+.sol-stat-label{font-size:10px;color:var(--color-text-tertiary);margin-bottom:2px}
+.sol-stat-val{font-size:16px;font-weight:500;color:var(--color-text-primary)}
+.bar-row{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.bar-label{font-size:12px;color:var(--color-text-secondary);width:110px;flex-shrink:0;text-align:right}
+.bar-track{flex:1;height:16px;background:var(--color-background-secondary);border-radius:4px;overflow:hidden}
+.bar-fill{height:100%;border-radius:4px;display:flex;align-items:center;padding-left:6px;font-size:10px;font-weight:500;color:#fff;transition:width .6s}
+.bar-num{font-size:12px;color:var(--color-text-secondary);width:28px;flex-shrink:0}
+.timeline-wrap{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:16px;margin-bottom:1.5rem}
+.items-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin-bottom:1.5rem}
+.item-row{background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:10px 12px;display:flex;justify-content:space-between;align-items:center}
+.item-name{font-size:12px;color:var(--color-text-primary)}
+.item-badge{font-size:11px;font-weight:500;padding:2px 8px;border-radius:4px}
+</style>
+
+<h2 class="sr-only">Dashboard de saídas do almoxarifado de Pocinho — primeiro mês de operação</h2>
+
+<div style="padding:1rem 0">
+
+<div class="metric-grid">
+  <div class="metric">
+    <div class="metric-label">Total de saídas</div>
+    <div class="metric-value">112</div>
+    <div class="metric-sub">unidades retiradas</div>
+  </div>
+  <div class="metric">
+    <div class="metric-label">Movimentações</div>
+    <div class="metric-value">44</div>
+    <div class="metric-sub">registros no período</div>
+  </div>
+  <div class="metric">
+    <div class="metric-label">Setores atendidos</div>
+    <div class="metric-value">7</div>
+    <div class="metric-sub">destinos diferentes</div>
+  </div>
+  <div class="metric">
+    <div class="metric-label">Solicitantes</div>
+    <div class="metric-value">9</div>
+    <div class="metric-sub">pessoas ativas</div>
+  </div>
+</div>
+
+<p class="section-title">Saídas por setor</p>
+
+<div class="charts-row">
+  <div class="chart-card">
+    <div class="chart-title">Volume retirado por setor (unidades)</div>
+    <div class="bar-row"><span class="bar-label">GUAPIARA</span><div class="bar-track"><div class="bar-fill" style="width:100%;background:#1F4E79">65</div></div><span class="bar-num">65</span></div>
+    <div class="bar-row"><span class="bar-label">OFICINA</span><div class="bar-track"><div class="bar-fill" style="width:47%;background:#375623">31</div></div><span class="bar-num">31</span></div>
+    <div class="bar-row"><span class="bar-label">PRODUÇÃO</span><div class="bar-track"><div class="bar-fill" style="width:27%;background:#614200">18</div></div><span class="bar-num">18</span></div>
+    <div class="bar-row"><span class="bar-label">CONSTRUÇÃO</span><div class="bar-track"><div class="bar-fill" style="width:7%;background:#4A0E8F">5</div></div><span class="bar-num">5</span></div>
+    <div class="bar-row"><span class="bar-label">LOGÍSTICA</span><div class="bar-track"><div class="bar-fill" style="width:6%;background:#0F6E56">4</div></div><span class="bar-num">4</span></div>
+    <div class="bar-row"><span class="bar-label">CARREGAMENTO</span><div class="bar-track"><div class="bar-fill" style="width:1.5%;background:#922B21">1</div></div><span class="bar-num">1</span></div>
+    <div class="bar-row"><span class="bar-label">DESCARGA</span><div class="bar-track"><div class="bar-fill" style="width:1.5%;background:#888">1</div></div><span class="bar-num">1</span></div>
+  </div>
+
+  <div class="chart-card">
+    <div class="chart-title">Distribuição percentual (%)</div>
+    <div class="legend">
+      <span><span class="legend-dot" style="background:#1F4E79"></span>Guapiara 58%</span>
+      <span><span class="legend-dot" style="background:#375623"></span>Oficina 27%</span>
+      <span><span class="legend-dot" style="background:#614200"></span>Produção 16%</span>
+      <span><span class="legend-dot" style="background:#4A0E8F"></span>Construção 4%</span>
+      <span><span class="legend-dot" style="background:#0F6E56"></span>Logística 4%</span>
+    </div>
+    <div style="position:relative;height:200px"><canvas id="pieChart" role="img" aria-label="Gráfico de pizza: Guapiara 58%, Oficina 27%, Produção 16%, demais 4%">Guapiara 65 un, Oficina 31 un, Produção 18 un, Construção 5 un, Logística 4 un, outros 2 un.</canvas></div>
+  </div>
+</div>
+
+<p class="section-title">Atividade por solicitante</p>
+
+<div class="sol-grid">
+  <div class="sol-card">
+    <div class="sol-header">
+      <div class="avatar" style="background:#D6E4F0;color:#1F4E79">JO</div>
+      <div><div class="sol-name">Jose</div><div class="sol-setor">Oficina · Logística · Constr.</div></div>
+    </div>
+    <div class="sol-stats">
+      <div class="sol-stat"><div class="sol-stat-label">Retiradas</div><div class="sol-stat-val">18</div></div>
+      <div class="sol-stat"><div class="sol-stat-label">Unidades</div><div class="sol-stat-val">26</div></div>
+      <div class="sol-stat"><div class="sol-stat-label">Setores</div><div class="sol-stat-val">4</div></div>
+    </div>
+  </div>
+  <div class="sol-card">
+    <div class="sol-header">
+      <div class="avatar" style="background:#FAC77533;color:#633806">AN</div>
+      <div><div class="sol-name">Anderson</div><div class="sol-setor">Guapiara</div></div>
+    </div>
+    <div class="sol-stats">
+      <div class="sol-stat"><div class="sol-stat-label">Retiradas</div><div class="sol-stat-val">5</div></div>
+      <div class="sol-stat"><div class="sol-stat-label">Unidades</div><div class="sol-stat-val">65</div></div>
+      <div class="sol-stat"><div class="sol-stat-label">Setores</div><div class="sol-stat-val">1</div></div>
+    </div>
+  </div>
+  <div class="sol-card">
+    <div class="sol-header">
+      <div class="avatar" style="background:#C0DD9733;color:#27500A">FE</div>
+      <div><div class="sol-name">Felipe</div><div class="sol-setor">Produção · Carregamento</div></div>
+    </div>
+    <div class="sol-stats">
+      <div class="sol-stat"><div class="sol-stat-label">Retiradas</div><div class="sol-stat-val">11</div></div>
+      <div class="sol-stat"><div class="sol-stat-label">Unidades</div><div class="sol-stat-val">17</div></div>
+      <div class="sol-stat"><div class="sol-stat-label">Setores</div><div class="sol-stat-val">2</div></div>
+    </div>
+  </div>
+  <div class="sol-card">
+    <div class="sol-header">
+      <div class="avatar" style="background:#B5D4F433;color:#0C447C">LU</div>
+      <div><div class="sol-name">Luiz (Motorista)</div><div class="sol-setor">Logística</div></div>
+    </div>
+    <div class="sol-stats">
+      <div class="sol-stat"><div class="sol-stat-label">Retiradas</div><div class="sol-stat-val">2</div></div>
+      <div class="sol-stat"><div class="sol-stat-label">Unidades</div><div class="sol-stat-val">2</div></div>
+      <div class="sol-stat"><div class="sol-stat-label">Setores</div><div class="sol-stat-val">1</div></div>
+    </div>
+  </div>
+  <div class="sol-card">
+    <div class="sol-header">
+      <div class="avatar" style="background:#F4C0D133;color:#72243E">BI</div>
+      <div><div class="sol-name">Biscuit</div><div class="sol-setor">Oficina</div></div>
+    </div>
+    <div class="sol-stats">
+      <div class="sol-stat"><div class="sol-stat-label">Retiradas</div><div class="sol-stat-val">3</div></div>
+      <div class="sol-stat"><div class="sol-stat-label">Unidades</div><div class="sol-stat-val">5</div></div>
+      <div class="sol-stat"><div class="sol-stat-label">Setores</div><div class="sol-stat-val">1</div></div>
+    </div>
+  </div>
+  <div class="sol-card">
+    <div class="sol-header">
+      <div class="avatar" style="background:#D3D1C733;color:#444441">DE</div>
+      <div><div class="sol-name">Deivide</div><div class="sol-setor">Oficina</div></div>
+    </div>
+    <div class="sol-stats">
+      <div class="sol-stat"><div class="sol-stat-label">Retiradas</div><div class="sol-stat-val">1</div></div>
+      <div class="sol-stat"><div class="sol-stat-label">Unidades</div><div class="sol-stat-val">2</div></div>
+      <div class="sol-stat"><div class="sol-stat-label">Setores</div><div class="sol-stat-val">1</div></div>
+    </div>
+  </div>
+  <div class="sol-card">
+    <div class="sol-header">
+      <div class="avatar" style="background:#F7C1C133;color:#791F1F">AU</div>
+      <div><div class="sol-name">Augusto</div><div class="sol-setor">Descarga</div></div>
+    </div>
+    <div class="sol-stats">
+      <div class="sol-stat"><div class="sol-stat-label">Retiradas</div><div class="sol-stat-val">1</div></div>
+      <div class="sol-stat"><div class="sol-stat-label">Unidades</div><div class="sol-stat-val">1</div></div>
+      <div class="sol-stat"><div class="sol-stat-label">Setores</div><div class="sol-stat-val">1</div></div>
+    </div>
+  </div>
+  <div class="sol-card">
+    <div class="sol-header">
+      <div class="avatar" style="background:#9FE1CB33;color:#085041">ED</div>
+      <div><div class="sol-name">Edson (Motorista)</div><div class="sol-setor">Logística</div></div>
+    </div>
+    <div class="sol-stats">
+      <div class="sol-stat"><div class="sol-stat-label">Retiradas</div><div class="sol-stat-val">1</div></div>
+      <div class="sol-stat"><div class="sol-stat-label">Unidades</div><div class="sol-stat-val">1</div></div>
+      <div class="sol-stat"><div class="sol-stat-label">Setores</div><div class="sol-stat-val">1</div></div>
+    </div>
+  </div>
+</div>
+
+<p class="section-title">Itens mais retirados no mês</p>
+
+<div class="items-grid">
+  <div class="item-row"><span class="item-name">Disco Flap 4½'' Alfacorte</span><span class="item-badge" style="background:#D6E4F0;color:#1F4E79">43 un</span></div>
+  <div class="item-row"><span class="item-name">Silicone Vermelho 280gr</span><span class="item-badge" style="background:#D6E4F0;color:#1F4E79">13 un</span></div>
+  <div class="item-row"><span class="item-name">Lixa 120 Starlux</span><span class="item-badge" style="background:#EAF3DE;color:#27500A">10 un</span></div>
+  <div class="item-row"><span class="item-name">Luminária LED MGC 200W</span><span class="item-badge" style="background:#EAF3DE;color:#27500A">5 un</span></div>
+  <div class="item-row"><span class="item-name">Desengripante Chemi 250ml</span><span class="item-badge" style="background:#EAF3DE;color:#27500A">5 un</span></div>
+  <div class="item-row"><span class="item-name">Abacadeira de Nylon c/100</span><span class="item-badge" style="background:#FAEEDA;color:#412402">3 un</span></div>
+  <div class="item-row"><span class="item-name">Soda Cáustica 25kg</span><span class="item-badge" style="background:#FAEEDA;color:#412402">12 un</span></div>
+  <div class="item-row"><span class="item-name">Fita Veda Rosca</span><span class="item-badge" style="background:#F1EFE8;color:#2C2C2A">4 un</span></div>
+</div>
+
+<div style="background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:14px 16px;font-size:12px;color:var(--color-text-secondary);margin-top:.5rem">
+  <i class="ti ti-calendar" aria-hidden="true" style="font-size:14px;vertical-align:-2px;margin-right:6px"></i>
+  Período registrado: <strong style="color:var(--color-text-primary)">29/04/2026 a 29/05/2026</strong> — 1º mês completo de operação da planilha de controle
+</div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+new Chart(document.getElementById('pieChart'),{
+  type:'doughnut',
+  data:{
+    labels:['Guapiara','Oficina','Produção','Construção Muro','Logística','Carregamento','Descarga'],
+    datasets:[{
+      data:[65,31,18,5,4,1,1],
+      backgroundColor:['#1F4E79','#375623','#614200','#4A0E8F','#0F6E56','#922B21','#888888'],
+      borderWidth:2,
+      borderColor:'transparent'
+    }]
+  },
+  options:{
+    responsive:true,
+    maintainAspectRatio:false,
+    plugins:{
+      legend:{display:false},
+      tooltip:{callbacks:{label:function(c){return ' '+c.label+': '+c.raw+' un';}}}
+    },
+    cutout:'60%'
+  }
+});
+</script>
